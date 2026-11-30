@@ -22,3 +22,12 @@
 | --- | --- |
 | `head-94a9d30f31/evo-light.png`, `evo-dark.png` | EvoNode details at their opening size |
 | `head-94a9d30f31/shared-light.png`, `shared-dark.png` | Shared masternode: "Amount (tDASH) 400.00000000", "Early-exit Penalty (tDASH) 5.00000000" |
+
+## Update: PR head `a49522b649`
+
+`a49522b649` reuses already-translated label strings: "Amount (unit)" via `BitcoinUnits::getAmountColumnTitle()`, "Early period" and "Early-exit penalty". These captures were rendered the same way as the `94a9d30f31` ones and supersede them:
+
+| File | Shows |
+| --- | --- |
+| `head-a49522b649/evo-light.png`, `evo-dark.png` | EvoNode details (unchanged apart from the operator key, which the fixture generates fresh on each run) |
+| `head-a49522b649/shared-light.png`, `shared-dark.png` | Shared masternode, now labelled "Early-exit penalty (tDASH)" |
