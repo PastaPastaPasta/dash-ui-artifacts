@@ -31,3 +31,12 @@
 | --- | --- |
 | `head-a49522b649/evo-light.png`, `evo-dark.png` | EvoNode details (unchanged apart from the operator key, which the fixture generates fresh on each run) |
 | `head-a49522b649/shared-light.png`, `shared-dark.png` | Shared masternode, now labelled "Early-exit penalty (tDASH)" |
+
+## Update: PR head `9753515587`
+
+`9753515587` replaces `a49522b649` in a force-push: the same commit, which now also reuses the translated "Standby dissolution". These captures supersede `head-a49522b649/*`:
+
+| File | Shows |
+| --- | --- |
+| `head-9753515587/evo-light.png`, `evo-dark.png` | EvoNode details |
+| `head-9753515587/shared-light.png`, `shared-dark.png` | Shared masternode, now labelled "Standby dissolution" |
