@@ -13,3 +13,12 @@
 | `comparison/after/evo-light.png`, `evo-dark.png` | Cards per section, raw unbroken values, a copy button per row, "Copy all details" |
 | `comparison/before/shared-light.png`, `shared-dark.png` | Share table squeezed into the text block, cut off at the default size |
 | `comparison/after/shared-light.png`, `shared-dark.png` | One card per share ("Share 2 (you)"), notes such as "40.0%", "same as refund" and "ended" shown dimmed beside the value |
+
+## Update: PR head `94a9d30f31`
+
+`94a9d30f31` copies share amounts and the early-exit penalty as plain numbers, with the unit moved into the label (for example "Amount (tDASH)"). It also sizes the dialog from its content, capped at 85% of the screen. These captures were rendered the same way, at the size the dialog opens with on a screen large enough to show it all (the headless test screen applies no cap). They supersede `comparison/after/*`:
+
+| File | Shows |
+| --- | --- |
+| `head-94a9d30f31/evo-light.png`, `evo-dark.png` | EvoNode details at their opening size |
+| `head-94a9d30f31/shared-light.png`, `shared-dark.png` | Shared masternode: "Amount (tDASH) 400.00000000", "Early-exit Penalty (tDASH) 5.00000000" |
