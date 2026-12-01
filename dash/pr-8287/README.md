@@ -40,3 +40,15 @@
 | --- | --- |
 | `head-9753515587/evo-light.png`, `evo-dark.png` | EvoNode details |
 | `head-9753515587/shared-light.png`, `shared-dark.png` | Shared masternode, now labelled "Standby dissolution" |
+
+## Update: PR head `049bc6ea7a`: compact screens
+
+`049bc6ea7a` adds `fix(qt): fit masternode dialogs to the screen they open on`. `SharedMnSizeFromContent()` now caps the dialog at 85% of the parent window's screen, whatever its size. Before, it used the primary screen and skipped the cap entirely below 640x480, which includes a 1280x800 panel at 2x scaling (640x400 logical).
+
+These captures show the shared masternode Details dialog (the `sharedMasternodeDetails` fixture: two shares, this wallet holds share 2) on a real X11 display (Xvnc with openbox) at a fixed screen size, with the Dash Light theme loaded. A temporary capture-only harness, not part of the PR, ran that one test under `QT_QPA_PLATFORM=xcb` and grabbed the whole screen once the dialog was shown. "Before" is the same build with `src/qt/sharedmnwidgets.cpp` taken from `9753515587`, the previous head.
+
+| File | Shows |
+| --- | --- |
+| `head-049bc6ea7a/compact-640x400-before.png` | 640x400 screen: the dialog opens at 1000x1058, past both screen edges, with no scroll bar and no buttons in view |
+| `head-049bc6ea7a/compact-640x400-after.png` | 640x400 screen: the dialog opens at 544x340 (frame 546x367), scrolls both ways, and Copy all details and Close stay visible |
+| `head-049bc6ea7a/compact-1280x720-after.png` | 1280x720 screen: 1000x612 (85% of the height); the share cards scroll (the cap already applied here before this commit) |
