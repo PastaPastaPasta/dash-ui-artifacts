@@ -2,7 +2,7 @@
 
 | | Revision |
 | --- | --- |
-| `after/` | head `9d1d3d6bb1db991b68e7e52656cb2cf06ba460ee` |
+| `after/` | head `67953084a83dbf8b3a734a3f978e717c99f530ec` |
 
 There is no `before/`: none of these screens exist on `main`. This set replaces the one captured at `c82ea91`, which showed a separate write site that the design no longer has.
 
@@ -38,100 +38,101 @@ Every file comes in four versions: `-desktop-light`, `-desktop-dark` (1440x900),
 | `staged-dialog-show-outranked-*` | "Show again" refused because the owner's decision comes first |
 | `staged-dialog-reply-hidden-parent-*` | a reply refused because the comment it answers is no longer shown |
 | `staged-dialog-session-changed-*` | the sign-in changed in another tab |
+| `staged-dialog-stopped-after-sending-*` | a write stopped after something was already sent: the outcome is unknown, not "nothing written" |
 | `staged-poll-voted-newer-*`, `staged-poll-missing-*` | a poll after voting, and a poll Dash Platform does not hold |
 | `staged-widgets-not-loaded-*` | the three blocks when their script did not load |
 
 SHA-256:
 
 ```
-10a74acba52f7d472ea35f58f093a682506f0fa48a286aabb2c1a774f1f8a720  after/builder-after-other-browser-desktop-dark.png
-c6d1bf0d88d74ad73dfbfe12d1e1eec598b94f3a3a9f983eb85cd41801a96770  after/builder-after-other-browser-desktop-light.png
-010539484c488a284cece891252c28ee22236565622debc8b8f74abbd38b2114  after/builder-after-other-browser-phone-dark.png
-360ce29c767ef8b92dfc2c6d511f140a3adc9cbfccfbe48ce45789d9be3e1397  after/builder-after-other-browser-phone-light.png
-cf4d62b9e9826e5b931087006ae9d8a560fd433110e29a87ceeecaf02d6a3515  after/builder-comment-settings-desktop-dark.png
-ed98e94d4586b39bc9a8b4889d22a4e0a6cbe85a2dfa390c4dac67516e6fbb62  after/builder-comment-settings-desktop-light.png
-93ce873d627d04bf0b23e7b6532fb8299327efc3c1abc23162e01bb52e55f9bb  after/builder-comment-settings-phone-dark.png
-e41c0755c062329ee94933c1f34d027d422f07c6b40a0200f528b87550f8065a  after/builder-comment-settings-phone-light.png
-421df52b3984f63689042e0a2617d21b9b0c01caa3504ef1bee00463eaf08bc1  after/builder-publish-cost-desktop-dark.png
-1ac92a1eccc9a8d7786e40b13878043410771ac82402bf68912f586a39f38212  after/builder-publish-cost-desktop-light.png
-4ece1d157154e58bfc9878f2a21f06269309764df6cd80070ea5176d751f2696  after/builder-publish-cost-phone-dark.png
-570cde3a1f34e4c83b697c9918913c16b04c04ca68d3d6ee1732284fa253841f  after/builder-publish-cost-phone-light.png
-4595367814ece39fb8a2cf6740f271adfd7fe3367979ff9ccb07ca3bbd29cc91  after/builder-reopened-settings-desktop-dark.png
-a32ccac91994cdc9e867ffa466979970767522add512c5663258a91ca951615e  after/builder-reopened-settings-desktop-light.png
-2b20cca4592b00d790333fc71473ea6146b985123bc209d3362bb25ce2173ee3  after/builder-reopened-settings-phone-dark.png
-eb0de41217d732006e29b00969d44a809bb03b2009a259e4220a0b4109b21e6e  after/builder-reopened-settings-phone-light.png
-57a865e787f9af6d32d8eebf07dc5597105433377551c68830211cb4997d7369  after/dialog-approve-desktop-dark.png
-57a865e787f9af6d32d8eebf07dc5597105433377551c68830211cb4997d7369  after/dialog-approve-desktop-light.png
-94ef9b032acbe5236fe395e3ccce18d9da5334431f0cba6ff21f2f2c44a448ea  after/dialog-approve-phone-dark.png
-94ef9b032acbe5236fe395e3ccce18d9da5334431f0cba6ff21f2f2c44a448ea  after/dialog-approve-phone-light.png
-22ec8bb6b63be0f53754583ca3bb17b7c34897ff54b916065d198e3320a4f3f1  after/dialog-comment-desktop-dark.png
-22ec8bb6b63be0f53754583ca3bb17b7c34897ff54b916065d198e3320a4f3f1  after/dialog-comment-desktop-light.png
-282b2a42138cdbab4a506f01f512822967a300c72a339d922f25c476b045dac1  after/dialog-comment-phone-dark.png
-282b2a42138cdbab4a506f01f512822967a300c72a339d922f25c476b045dac1  after/dialog-comment-phone-light.png
-e2f529b47f778cdd3504cf5c794f8dc9fa5b9c3c7f050e48108771446c7cc135  after/dialog-delete-desktop-dark.png
-e2f529b47f778cdd3504cf5c794f8dc9fa5b9c3c7f050e48108771446c7cc135  after/dialog-delete-desktop-light.png
-31bc38c4fb18d01bc78706e9e6cba58d14a2afd7f0864bc803ae3112c2216ce2  after/dialog-delete-phone-dark.png
-31bc38c4fb18d01bc78706e9e6cba58d14a2afd7f0864bc803ae3112c2216ce2  after/dialog-delete-phone-light.png
-1eeae71c5a29cea0bfa3974fa9af207b30134f19a7e9aba3f964051c629efebd  after/dialog-hide-desktop-dark.png
-1eeae71c5a29cea0bfa3974fa9af207b30134f19a7e9aba3f964051c629efebd  after/dialog-hide-desktop-light.png
-ebf5b3b51ed9c0d689c28526f121bdaa99e629576218c0c45e3040cf2daae917  after/dialog-hide-phone-dark.png
-ebf5b3b51ed9c0d689c28526f121bdaa99e629576218c0c45e3040cf2daae917  after/dialog-hide-phone-light.png
-2515732041c8ddbf6fb2c6e02acb0309d454857f259d638bdacfa865aa56978c  after/dialog-owner-hide-desktop-dark.png
-2515732041c8ddbf6fb2c6e02acb0309d454857f259d638bdacfa865aa56978c  after/dialog-owner-hide-desktop-light.png
-2a38f3abbefd2df3e1c504b639dce83827f7614b6bb0d8b3634d76668c29ba00  after/dialog-owner-hide-phone-dark.png
-2a38f3abbefd2df3e1c504b639dce83827f7614b6bb0d8b3634d76668c29ba00  after/dialog-owner-hide-phone-light.png
-dabe925df59442e010e517724929960b3759091dbc5d9ef5da7e485b8a337a3b  after/dialog-reply-desktop-dark.png
-dabe925df59442e010e517724929960b3759091dbc5d9ef5da7e485b8a337a3b  after/dialog-reply-desktop-light.png
-2d0b3760b8060b9f5cac1424000c94ed3537248c45bb11d8bdee37523f10bd64  after/dialog-reply-phone-dark.png
-2d0b3760b8060b9f5cac1424000c94ed3537248c45bb11d8bdee37523f10bd64  after/dialog-reply-phone-light.png
-14c248b90b7352c73e4169e151a7726b44d1de23ef573236a5ab565d37e92a90  after/dialog-vote-desktop-dark.png
-14c248b90b7352c73e4169e151a7726b44d1de23ef573236a5ab565d37e92a90  after/dialog-vote-desktop-light.png
-9501e13990e657e261c2cb017942d246f939f199e3fc66bc81fb28040dda3376  after/dialog-vote-phone-dark.png
-9501e13990e657e261c2cb017942d246f939f199e3fc66bc81fb28040dda3376  after/dialog-vote-phone-light.png
-79103eb3f1b4c1f5a4750f9b833d51e28ca9ebf4192f1eaefcdc3f0bf8236a48  after/dialog-vote-refused-desktop-dark.png
-79103eb3f1b4c1f5a4750f9b833d51e28ca9ebf4192f1eaefcdc3f0bf8236a48  after/dialog-vote-refused-desktop-light.png
-4de83fe6b31af0ebec52004c8f9d958057a5f92e7621b0da3ea855ab0625a192  after/dialog-vote-refused-phone-dark.png
-4de83fe6b31af0ebec52004c8f9d958057a5f92e7621b0da3ea855ab0625a192  after/dialog-vote-refused-phone-light.png
-8df134bb9ed037c4ce8f8f4a5bd4422d7f4d212a26fb87e52d205d0c73544038  after/site-approved-desktop-dark.png
-8df134bb9ed037c4ce8f8f4a5bd4422d7f4d212a26fb87e52d205d0c73544038  after/site-approved-desktop-light.png
-970fe0908496fa0eb3a2d710f5b73adb51743d736ac777456373516e033d9ed0  after/site-approved-phone-dark.png
-970fe0908496fa0eb3a2d710f5b73adb51743d736ac777456373516e033d9ed0  after/site-approved-phone-light.png
-01b070d61f77837ea3622cabc998873d65e5faefad22c4002d8e576de81a6a49  after/site-empty-desktop-dark.png
-01b070d61f77837ea3622cabc998873d65e5faefad22c4002d8e576de81a6a49  after/site-empty-desktop-light.png
-077195b46e87176c62dfa15e2004b990a8e3612fcff49e42f7bb88f5ed43a8a8  after/site-empty-phone-dark.png
-077195b46e87176c62dfa15e2004b990a8e3612fcff49e42f7bb88f5ed43a8a8  after/site-empty-phone-light.png
-b048c87ec384b24996cf8da6bfc399dad589d41a7865f9e067532aa435d1b463  after/site-invited-not-invited-desktop-dark.png
-b048c87ec384b24996cf8da6bfc399dad589d41a7865f9e067532aa435d1b463  after/site-invited-not-invited-desktop-light.png
-21a96fda58458befbbd29ff9cb56f5267566d7407258659b2f6c85c91a7766c0  after/site-invited-not-invited-phone-dark.png
-21a96fda58458befbbd29ff9cb56f5267566d7407258659b2f6c85c91a7766c0  after/site-invited-not-invited-phone-light.png
-c29dd309fe4fa0e7c8b2c89d54389d3eda0ea9a78c8e8b468db9ed03aaa55a22  after/site-invited-signed-out-desktop-dark.png
-c29dd309fe4fa0e7c8b2c89d54389d3eda0ea9a78c8e8b468db9ed03aaa55a22  after/site-invited-signed-out-desktop-light.png
-8cc336306adeaf216eb5a158a9ac8ecefb66a4979c6cbe4186c7e94aa2383a32  after/site-invited-signed-out-phone-dark.png
-8cc336306adeaf216eb5a158a9ac8ecefb66a4979c6cbe4186c7e94aa2383a32  after/site-invited-signed-out-phone-light.png
-8c4111e1f4be096fca4782c029ad9bb82fd3c7bb613753779422021cfade0a75  after/site-moderator-hidden-desktop-dark.png
-8c4111e1f4be096fca4782c029ad9bb82fd3c7bb613753779422021cfade0a75  after/site-moderator-hidden-desktop-light.png
-5c226d5217b89102961933082b8e660391e5b1b01f5da1e5966af3c043383ab1  after/site-moderator-hidden-phone-dark.png
-5c226d5217b89102961933082b8e660391e5b1b01f5da1e5966af3c043383ab1  after/site-moderator-hidden-phone-light.png
-1e5838e1d39186a1524dcc607eb90ef83c16509fb149891a595d418d66b4b8bd  after/site-moderator-owner-hid-desktop-dark.png
-1e5838e1d39186a1524dcc607eb90ef83c16509fb149891a595d418d66b4b8bd  after/site-moderator-owner-hid-desktop-light.png
-ef3c5dd6feededa497accac342f06fe1413a1d87ecfe0994bd71ceb403f949ad  after/site-moderator-owner-hid-phone-dark.png
-ef3c5dd6feededa497accac342f06fe1413a1d87ecfe0994bd71ceb403f949ad  after/site-moderator-owner-hid-phone-light.png
-d8d235979f015c9683ff61b104043d91b906d3853de3fcf9cd8bbb19d981e5f5  after/site-moderator-queue-desktop-dark.png
-d8d235979f015c9683ff61b104043d91b906d3853de3fcf9cd8bbb19d981e5f5  after/site-moderator-queue-desktop-light.png
-3d69dc8787c105878598a5d774c855e798d9c1063b8973d29ab3e66028ba2c6f  after/site-moderator-queue-phone-dark.png
-3d69dc8787c105878598a5d774c855e798d9c1063b8973d29ab3e66028ba2c6f  after/site-moderator-queue-phone-light.png
-5c659670dadae8c861852924fccb3e14d0c4119c7319db389a2c33a792d94cb5  after/site-show-more-after-hide-desktop-dark.png
-5c659670dadae8c861852924fccb3e14d0c4119c7319db389a2c33a792d94cb5  after/site-show-more-after-hide-desktop-light.png
-ebe380053108067597c02c319f3e272af1f6e3c396bff813f3c44859e2f1e714  after/site-show-more-after-hide-phone-dark.png
-ebe380053108067597c02c319f3e272af1f6e3c396bff813f3c44859e2f1e714  after/site-show-more-after-hide-phone-light.png
-f964876e0716c9f8bd28eb95232fdb14ef818b19626d946fbcede46b88c19de2  after/site-signed-out-desktop-dark.png
-60aa4e90f44f11540c19c9d24be05ac51d6e90e4e238332eae6a85fc4a024396  after/site-signed-out-desktop-light.png
-39a5d1e6224012f2d25c1467d647d931828365ecec9d7b0259236d3042b30859  after/site-signed-out-phone-dark.png
-39a5d1e6224012f2d25c1467d647d931828365ecec9d7b0259236d3042b30859  after/site-signed-out-phone-light.png
-daa1d36f88acf76ae3cf86fe281a39578c44485ee659d4b1b4071d4b41a94222  after/site-visitor-waiting-desktop-dark.png
-daa1d36f88acf76ae3cf86fe281a39578c44485ee659d4b1b4071d4b41a94222  after/site-visitor-waiting-desktop-light.png
-b5dca69fbd4eaa8f2c7fa2ff51a3b7dbd5551e49766b7e1db2ae2ee70d83fc1b  after/site-visitor-waiting-phone-dark.png
-b5dca69fbd4eaa8f2c7fa2ff51a3b7dbd5551e49766b7e1db2ae2ee70d83fc1b  after/site-visitor-waiting-phone-light.png
+220ed8ec22ff3962f8ee99b54ba5b037f6ae4194ea2467023f933d8ea6443fe4  after/builder-after-other-browser-desktop-dark.png
+9f1a2634deff5d63713c9068a58770c95cd7bc2ba7682cb7eace3d1afcd465c6  after/builder-after-other-browser-desktop-light.png
+f37103d522ea813a1be81645c9e79f01fcb1af3ff95744ec54ba8d269ca550f0  after/builder-after-other-browser-phone-dark.png
+76c372a87d0d5ca8e8f28eae9f73bc3677605c46bd042053c0dbb8f938507e2c  after/builder-after-other-browser-phone-light.png
+9b6b678a91e373df11ffb0a87e32a7613dd73c635be2fb8e9d55843890f0f17b  after/builder-comment-settings-desktop-dark.png
+a472d35b02f9f9b9cb817e5e76498dd7383dafe17768e9b2c3587034d0aa65ec  after/builder-comment-settings-desktop-light.png
+c07164aa6bd398e3f1b4c4e4832e8780d72dc160fed90d6e62f4428645a9c5a3  after/builder-comment-settings-phone-dark.png
+eeaba8a0136cedd333472d1270261206d0ae8eb290c468333ca523b2abea887b  after/builder-comment-settings-phone-light.png
+9381a85b1a5aa1c324067316e18fd209f559a911d220708b1631002409389be7  after/builder-publish-cost-desktop-dark.png
+463f354572cbff920ea74ea5ee902764977874732ea13667afc8665ba6c2b588  after/builder-publish-cost-desktop-light.png
+52c18f47fc2d3514ea167075276c5006001f9ce67b43d35f9ac2973a68407898  after/builder-publish-cost-phone-dark.png
+18a04c60ab684136eae1cb2573dbb3d65104b7961077e4ee3e6aab9dab9e05c5  after/builder-publish-cost-phone-light.png
+0d32286a7f0d19c2846bf0c373fec9c3dd9b45f2071b7dd7e1e53c8bd89bed9b  after/builder-reopened-settings-desktop-dark.png
+34a78b5bfbd47d7ffce10404fdbb044ed277d038c8b6f7c614d7647cd07f18f7  after/builder-reopened-settings-desktop-light.png
+8ba49af1274633bb7216ceac3ba9c4ad00a4f70c8fdbb6a4b7874b5641067dae  after/builder-reopened-settings-phone-dark.png
+3c4ba2c99070a8a18bcbfd8b5509b45bbb058802e03fd6cc50f678f4849c2aa5  after/builder-reopened-settings-phone-light.png
+8856ca332aa1568878f959999dd8bc25058292f3f3ab773927160f2d50081853  after/dialog-approve-desktop-dark.png
+8856ca332aa1568878f959999dd8bc25058292f3f3ab773927160f2d50081853  after/dialog-approve-desktop-light.png
+39929f5094560f41a8ba4e06bc01135d1e281e4cfc0060fdf8f6aeeae5509556  after/dialog-approve-phone-dark.png
+39929f5094560f41a8ba4e06bc01135d1e281e4cfc0060fdf8f6aeeae5509556  after/dialog-approve-phone-light.png
+8fcb4d7bc64ab538b2f1fec774e51217ca5f7d71966c619a350eb1f0bafb326a  after/dialog-comment-desktop-dark.png
+8fcb4d7bc64ab538b2f1fec774e51217ca5f7d71966c619a350eb1f0bafb326a  after/dialog-comment-desktop-light.png
+8bd6e16a3960ebc8914c9df7c2b4819d758e0a41189605dfc9811691bdefcdcf  after/dialog-comment-phone-dark.png
+8bd6e16a3960ebc8914c9df7c2b4819d758e0a41189605dfc9811691bdefcdcf  after/dialog-comment-phone-light.png
+087ed0f91bbca79ce63e651d74679119791fd1b0048ddb0b2c732a15f917d584  after/dialog-delete-desktop-dark.png
+087ed0f91bbca79ce63e651d74679119791fd1b0048ddb0b2c732a15f917d584  after/dialog-delete-desktop-light.png
+55c1b2e1f8e74e502cfb289274ae3068d640bdb7cea4f23d63587e61deaddf09  after/dialog-delete-phone-dark.png
+55c1b2e1f8e74e502cfb289274ae3068d640bdb7cea4f23d63587e61deaddf09  after/dialog-delete-phone-light.png
+fdce2b2152bae475df067f3783418fb6612f92929549bcb9ebda419be08c01d0  after/dialog-hide-desktop-dark.png
+fdce2b2152bae475df067f3783418fb6612f92929549bcb9ebda419be08c01d0  after/dialog-hide-desktop-light.png
+003708294dfd1e6d38ceea18067b28a7712db736db0823a3d4a380f6da6d2f79  after/dialog-hide-phone-dark.png
+003708294dfd1e6d38ceea18067b28a7712db736db0823a3d4a380f6da6d2f79  after/dialog-hide-phone-light.png
+4ed2661ed5b85c23925324c3ff41e318634d418ec4602a76ff00042912cb243c  after/dialog-owner-hide-desktop-dark.png
+4ed2661ed5b85c23925324c3ff41e318634d418ec4602a76ff00042912cb243c  after/dialog-owner-hide-desktop-light.png
+2628acbde34b21be4a0747e39643f199101679bad320650a9406d8ab3c60930c  after/dialog-owner-hide-phone-dark.png
+2628acbde34b21be4a0747e39643f199101679bad320650a9406d8ab3c60930c  after/dialog-owner-hide-phone-light.png
+bef09ec4243c2108be1650f9bfe623f5cba742c8f308155cf82786cea4ab7386  after/dialog-reply-desktop-dark.png
+bef09ec4243c2108be1650f9bfe623f5cba742c8f308155cf82786cea4ab7386  after/dialog-reply-desktop-light.png
+8bfbca0515fb2754fc3e58e5affa75cdf64196e6684b6be93e92d18cbdc8b0c7  after/dialog-reply-phone-dark.png
+8bfbca0515fb2754fc3e58e5affa75cdf64196e6684b6be93e92d18cbdc8b0c7  after/dialog-reply-phone-light.png
+1b4924e68ea5fec930102af7ece51eb406dee4c0187dce21ea2e7e5e5e66ceb1  after/dialog-vote-desktop-dark.png
+1b4924e68ea5fec930102af7ece51eb406dee4c0187dce21ea2e7e5e5e66ceb1  after/dialog-vote-desktop-light.png
+c6c466f4b94b09889cd2541a486cfb8b894376889609ea06b30e1be5c5ef5deb  after/dialog-vote-phone-dark.png
+c6c466f4b94b09889cd2541a486cfb8b894376889609ea06b30e1be5c5ef5deb  after/dialog-vote-phone-light.png
+749af4f861be722d09c708c88e21e0ea3e1ba0d872e949e93680858375e99fa9  after/dialog-vote-refused-desktop-dark.png
+749af4f861be722d09c708c88e21e0ea3e1ba0d872e949e93680858375e99fa9  after/dialog-vote-refused-desktop-light.png
+bdf8f08e0945f2167860b39aa236bd55a1248be20f391ece5eac1da45a0e857c  after/dialog-vote-refused-phone-dark.png
+bdf8f08e0945f2167860b39aa236bd55a1248be20f391ece5eac1da45a0e857c  after/dialog-vote-refused-phone-light.png
+fd717fccc11bc989139ddf6d4eafcfabfa3f3e0f9b68ec394174c72c5824dea0  after/site-approved-desktop-dark.png
+fd717fccc11bc989139ddf6d4eafcfabfa3f3e0f9b68ec394174c72c5824dea0  after/site-approved-desktop-light.png
+5bd7c64aea19ba2b72e9d7ab7bdcb3f0757d40bedba39f0380348e72b810040e  after/site-approved-phone-dark.png
+5bd7c64aea19ba2b72e9d7ab7bdcb3f0757d40bedba39f0380348e72b810040e  after/site-approved-phone-light.png
+346c7abb74b498aab055779e90ab54000a8d11bdae095a72ece8799b375fe265  after/site-empty-desktop-dark.png
+346c7abb74b498aab055779e90ab54000a8d11bdae095a72ece8799b375fe265  after/site-empty-desktop-light.png
+718a3112c66eac0ffc0287ec37c727a2c89b2973625dfcc913efc3ed29354a1a  after/site-empty-phone-dark.png
+718a3112c66eac0ffc0287ec37c727a2c89b2973625dfcc913efc3ed29354a1a  after/site-empty-phone-light.png
+1cefec4836afbb15b7389b0cfa0b338fb021684e32ace1c95124d2ee52985e21  after/site-invited-not-invited-desktop-dark.png
+1cefec4836afbb15b7389b0cfa0b338fb021684e32ace1c95124d2ee52985e21  after/site-invited-not-invited-desktop-light.png
+127728315d7dcb68924b1382ffb66afd499ec7d5418424730553f24eb8305e7c  after/site-invited-not-invited-phone-dark.png
+127728315d7dcb68924b1382ffb66afd499ec7d5418424730553f24eb8305e7c  after/site-invited-not-invited-phone-light.png
+d15468109f28ea412b709abeeb6246ff82420c319764f7a52dbb28836e041522  after/site-invited-signed-out-desktop-dark.png
+d15468109f28ea412b709abeeb6246ff82420c319764f7a52dbb28836e041522  after/site-invited-signed-out-desktop-light.png
+f7f8f1b868cbe0d4dc680891f9783861ae70bbb0f2ffb200f3286a23767da3de  after/site-invited-signed-out-phone-dark.png
+f7f8f1b868cbe0d4dc680891f9783861ae70bbb0f2ffb200f3286a23767da3de  after/site-invited-signed-out-phone-light.png
+fef94c648e6a17c3caae2b53569a7a6606187cdb46f640dd519539377b19dae9  after/site-moderator-hidden-desktop-dark.png
+fef94c648e6a17c3caae2b53569a7a6606187cdb46f640dd519539377b19dae9  after/site-moderator-hidden-desktop-light.png
+48baceec3a51bb6c18675a55ebe464a69530c8f8342dd5795acdee2d387cb324  after/site-moderator-hidden-phone-dark.png
+48baceec3a51bb6c18675a55ebe464a69530c8f8342dd5795acdee2d387cb324  after/site-moderator-hidden-phone-light.png
+92239cf535b5561206512f6b82a113766f04cfce0f74b37882385444f162c21e  after/site-moderator-owner-hid-desktop-dark.png
+92239cf535b5561206512f6b82a113766f04cfce0f74b37882385444f162c21e  after/site-moderator-owner-hid-desktop-light.png
+a7abbbd3ea1eeac612c5d522cd7b59a1adeda71b46f7f3c2b2707bd5f7253e17  after/site-moderator-owner-hid-phone-dark.png
+a7abbbd3ea1eeac612c5d522cd7b59a1adeda71b46f7f3c2b2707bd5f7253e17  after/site-moderator-owner-hid-phone-light.png
+45570ee6fd9af278ef104aed1ca536b94a091b2ce99f114945c17ff0b91177e3  after/site-moderator-queue-desktop-dark.png
+45570ee6fd9af278ef104aed1ca536b94a091b2ce99f114945c17ff0b91177e3  after/site-moderator-queue-desktop-light.png
+86af4b50174c82e654fae03924bb12ab1cd769423ab1ff4c610b73a30b882149  after/site-moderator-queue-phone-dark.png
+86af4b50174c82e654fae03924bb12ab1cd769423ab1ff4c610b73a30b882149  after/site-moderator-queue-phone-light.png
+517a5dae6e5f82d0962e9fe59c29ef2a886645732c8d21b90583a9f7351a4d7b  after/site-show-more-after-hide-desktop-dark.png
+517a5dae6e5f82d0962e9fe59c29ef2a886645732c8d21b90583a9f7351a4d7b  after/site-show-more-after-hide-desktop-light.png
+3d523d25768c48fdd45baab3a36d6916c3015c041dc7f4bbcc191fbd4015e86f  after/site-show-more-after-hide-phone-dark.png
+3d523d25768c48fdd45baab3a36d6916c3015c041dc7f4bbcc191fbd4015e86f  after/site-show-more-after-hide-phone-light.png
+34adf1ce83fb9f55d32f04d1d68ae26d487d438f843574e316a80748bee4b53a  after/site-signed-out-desktop-dark.png
+efa4226d6b946fc352912a53e0339f5535ae95ac55392e5459feb6543f087911  after/site-signed-out-desktop-light.png
+bf474a93db3abd40bec4ec2db0d197df096f53bb671d73ee7f14c5eea3f40b1f  after/site-signed-out-phone-dark.png
+bf474a93db3abd40bec4ec2db0d197df096f53bb671d73ee7f14c5eea3f40b1f  after/site-signed-out-phone-light.png
+f48cf3b629cfe6e399f4e6b3051fc07e3cdcf6641aa11470ea59285032f2d740  after/site-visitor-waiting-desktop-dark.png
+f48cf3b629cfe6e399f4e6b3051fc07e3cdcf6641aa11470ea59285032f2d740  after/site-visitor-waiting-desktop-light.png
+23e5598f3190d6d642422a1344bca7b9e304577cc1d8c58e1e92c2db48e2a8f7  after/site-visitor-waiting-phone-dark.png
+23e5598f3190d6d642422a1344bca7b9e304577cc1d8c58e1e92c2db48e2a8f7  after/site-visitor-waiting-phone-light.png
 95493069eb627721e7c62a7e37f5a0d1d90c485cc9d5fb2c962a010a0390f19f  after/staged-comments-count-on-platform-desktop-dark.png
 6e9339ed86912732b38267cfb5bc80913013975087c35b099ec08d92bfc3a039  after/staged-comments-count-on-platform-desktop-light.png
 4c55b5b49329ff97f9e42ab5269be7efb0acf9122348a2fb4313a4052ba9a2c0  after/staged-comments-count-on-platform-phone-dark.png
@@ -151,7 +152,7 @@ b0dbd323dc1aa5fe8cef229c274461824d9d99487516aa45bc61205002a4d0ac  after/staged-c
 87b909d66925125dc4ec8bb627da97f06252da921b0613f772b97b787aa45a2a  after/staged-dialog-answered-desktop-dark.png
 59433190d73bc09d197065ce430c38a12393c9faacb9ec3c0c3ac25dcddedd6d  after/staged-dialog-answered-desktop-light.png
 dfd8718678e4c067770660a7b2d836726b5a6c65c7265d8cf9ce791331d93230  after/staged-dialog-answered-phone-dark.png
-23170b51a7275fb96db2d64534b63761d4f254b3012fef032ccae3367af8d2b0  after/staged-dialog-answered-phone-light.png
+70367308f89669346d3b1031dfb88813fbbeb803fbb3fe39e1dddd8f79fd17ed  after/staged-dialog-answered-phone-light.png
 50c8e758e9522eda627278606d17fb5d290cbd381185a5d17728abcc0c674082  after/staged-dialog-code-desktop-dark.png
 f5f11ce35f2cb0c8c1dac43645ed451b4df7f01b5725323b8d6e2ae69b5760d3  after/staged-dialog-code-desktop-light.png
 f94d4058f2db46dc3692e09529641baf3c0c44d5c2b8244491dac3975705c519  after/staged-dialog-code-phone-dark.png
@@ -176,6 +177,10 @@ c5da2e4709b75f2365a1e2f31e60d1343c5ef6a8f4f54bd4d2038e4f6ecfde81  after/staged-d
 b17328d3e12482c8215247ba9e4748988abba60df72c899cde7987c628bfcf67  after/staged-dialog-show-outranked-desktop-light.png
 a9d31cb656e651a0ad00bd7cbb87eaef3118cbbba8e6414aa20e5dda297de2a1  after/staged-dialog-show-outranked-phone-dark.png
 93b3d0f91264188d5e459d91e046df424f104db18467837fd666f758f726220a  after/staged-dialog-show-outranked-phone-light.png
+a9e8a8e88af11e9b850742f54487d99674a6ab9d95d2d9cfe63f1f9a76a12ff0  after/staged-dialog-stopped-after-sending-desktop-dark.png
+6c0994032b1e962430d35a6d33cf328b93bcde2eee8c51f4a90630b8f74788c7  after/staged-dialog-stopped-after-sending-desktop-light.png
+625d9d33329f8373bde3c6371455be8abe5b33b03edb828568279f2e80c9ee95  after/staged-dialog-stopped-after-sending-phone-dark.png
+e329b969a1fce4b66cd42559d506e7ef3950bc1eb6362e5cca46b235eba1875d  after/staged-dialog-stopped-after-sending-phone-light.png
 7317fb6979a098f6df08950b03e079e12351a357fcfba836983ef8923d04e972  after/staged-poll-missing-desktop-dark.png
 27b445bdaaba9d141f934ab21c220e1fb55579b7c1bddfd48a466d7d1f067175  after/staged-poll-missing-desktop-light.png
 2db5050c5d31ef2d33cb41b60d24c723e5efe99ebca3604010a6a216240e1b59  after/staged-poll-missing-phone-dark.png
@@ -188,12 +193,12 @@ ac8f4e57bb25d7ea8dd7ce97c72d65282ca652f24ff0ac5e9c4dc5580e866a35  after/staged-w
 5fe8ef79e894f63c0c8aa77f47a681645812d9f0c4dfb6bd04ca38e45eca6d10  after/staged-widgets-not-loaded-desktop-light.png
 21037823b25dc4c3cf0bcead0d7745c421a475f6851175a8fc924f82e8d1bd8e  after/staged-widgets-not-loaded-phone-dark.png
 ccec8b1eeaed3ad4eacc3179d61195f4a2dc9dddf0d47d4594bff885efdad8e7  after/staged-widgets-not-loaded-phone-light.png
-0b30a5bfc6f6d9846ebfd269b09844717a391ada9802b5154923c3490300758d  after/visitor-signin-answered-desktop-dark.png
-0b30a5bfc6f6d9846ebfd269b09844717a391ada9802b5154923c3490300758d  after/visitor-signin-answered-desktop-light.png
-77bcf11ece87238b0838f5d2177fd97a98d2ef68fb1904f28f3b33dc25db0477  after/visitor-signin-answered-phone-dark.png
-77bcf11ece87238b0838f5d2177fd97a98d2ef68fb1904f28f3b33dc25db0477  after/visitor-signin-answered-phone-light.png
-4abef36645d6385db1093d6590defb2ea6c3b43083fcccb31cec53f9489f252e  after/visitor-signin-code-desktop-dark.png
-4abef36645d6385db1093d6590defb2ea6c3b43083fcccb31cec53f9489f252e  after/visitor-signin-code-desktop-light.png
-b4156372648718ab237569a9f213b517bcd7e8e0d2e3d4c59394628068451156  after/visitor-signin-code-phone-dark.png
-b4156372648718ab237569a9f213b517bcd7e8e0d2e3d4c59394628068451156  after/visitor-signin-code-phone-light.png
+457b6fd3e75f19999b5d8aaf3266c1a55015083ee2d3416f8a0d56572e5133dc  after/visitor-signin-answered-desktop-dark.png
+457b6fd3e75f19999b5d8aaf3266c1a55015083ee2d3416f8a0d56572e5133dc  after/visitor-signin-answered-desktop-light.png
+66bea5cd954ecf8f0e71ddeba142a23c377880daf5c7cc79b89d2eb5d92e6e62  after/visitor-signin-answered-phone-dark.png
+66bea5cd954ecf8f0e71ddeba142a23c377880daf5c7cc79b89d2eb5d92e6e62  after/visitor-signin-answered-phone-light.png
+a950fb9af86f6bd2f2a406453745d2463eebd53add31b0da259b6e1501c6f116  after/visitor-signin-code-desktop-dark.png
+a950fb9af86f6bd2f2a406453745d2463eebd53add31b0da259b6e1501c6f116  after/visitor-signin-code-desktop-light.png
+53f79001251f5c87bde59d3f47e1f2a6a92848f6f7c4be80e1d744987b1b2d24  after/visitor-signin-code-phone-dark.png
+53f79001251f5c87bde59d3f47e1f2a6a92848f6f7c4be80e1d744987b1b2d24  after/visitor-signin-code-phone-light.png
 ```
