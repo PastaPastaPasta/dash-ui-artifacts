@@ -1,0 +1,14 @@
+# radar PR #65: reward windows for young evonodes
+
+Platform rewards card on `/mn/<protx>?tab=platform`, 1280×900 at 2×, light, UTC, en-US, live mainnet data read on 2026-12-06 around 14:45 to 14:52 UTC.
+
+- **before/**: production explorer.dashhq.org, build `9e3ac95e1bc4`. main at `196f9fe7` has no changes to the masternode page or Radar schemas beyond that build.
+- **after/**: PR head `d04268cb`, a production build served through the real edge Worker against the same live backends.
+
+| File | Evonode | Reward record | What changes |
+|---|---|---|---|
+| young-platform-rewards.png | a4fefee3…2b89 | 17 days | 30/90/365-day rows gone; "Since 18 Nov (17 days)"; turns "since 18 Nov"; rank line says it isn't ranked over 30 days yet |
+| example-platform-rewards.png | 360b604f…540f | 42 days | 90/365-day rows gone; 30-day row kept |
+| full-platform-rewards.png | d353cdca…7eff | over a year | nothing (no regression) |
+
+Live values (balances, "read N min ago", next block) moved slightly between the two captures.
