@@ -12,3 +12,7 @@ Platform rewards card on `/mn/<protx>?tab=platform`, 1280×900 at 2×, light, UT
 | full-platform-rewards.png | d353cdca…7eff | over a year | nothing (no regression) |
 
 Live values (balances, "read N min ago", next block) moved slightly between the two captures.
+
+## Live after deploy
+
+- **live-after/**: production explorer.dashhq.org after deploying main `0b420442` (radar-web version `c49c9a3a-1d57-47f9-bf4f-8566e5e4570e`; the previous version was `525dd7a9-f464-47dd-b3a8-b9b91a4b7b67`). Same nodes and capture settings, about 15:20 UTC.
