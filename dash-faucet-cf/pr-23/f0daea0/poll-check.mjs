@@ -1,0 +1,31 @@
+import { chromium } from "playwright";
+import fs from "node:fs";
+const root = process.argv[2];
+const base = { status: "ok", network: "testnet", coreFaucetAmount: 1, providers: [], rateLimits: {}, invitationsEnabled: true,
+  invitationNetwork: "mainnet", invitationAmount: 0.03, invitationMaxPerRequest: 1, invitationDepositAddress: "Xm77DBJzsf6aMBSb25BAzTNxcjgvUECEeB" };
+const paused = { ...base, invitationInventory: { available: 0, preparing: 0, issued: 3 }, invitationBalance: 0.0078, invitationsUnfunded: true };
+const errored = { ...base, invitationInventory: { available: 0, preparing: 0, issued: 0 }, invitationError: "boom" };
+const funded = { ...base, invitationInventory: { available: 2, preparing: 0, issued: 0 }, invitationBalance: 0.0078, invitationsUnfunded: false };
+const seq = [paused, errored, funded];
+let i = 0;
+const browser = await chromium.launch({ executablePath: process.env.HOME + "/.cache/ms-playwright/chromium-1255/chrome-linux64/chrome" });
+const page = await browser.newPage();
+await page.clock.install();
+await page.route("**/*", (route) => {
+  const url = new URL(route.request().url());
+  if (url.pathname === "/api/status") return route.fulfill({ json: seq[Math.min(i++, seq.length - 1)] });
+  if (url.hostname !== "faucet.local") return route.abort();
+  const p = url.pathname === "/invitations" ? "/invitations.html" : url.pathname;
+  return fs.existsSync(root + p) ? route.fulfill({ path: root + p }) : route.fulfill({ status: 404 });
+});
+const state = () => page.evaluate(() => ({ btnHidden: document.getElementById("invitationBtn").hidden, notice: !document.getElementById("invitationPausedNotice").hidden }));
+await page.goto("http://faucet.local/invitations");
+await page.waitForSelector("#invitationPausedNotice:not([hidden])");
+console.log("paused", JSON.stringify(await state()));
+await page.clock.runFor(61000); await page.waitForTimeout(500);
+console.log("after errored poll", i, JSON.stringify(await state()));
+await page.clock.runFor(61000); await page.waitForTimeout(500);
+console.log("after funded poll", i, JSON.stringify(await state()));
+await page.clock.runFor(180000); await page.waitForTimeout(500);
+console.log("polls stop after unpause", i);
+await browser.close();

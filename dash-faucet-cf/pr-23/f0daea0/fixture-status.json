@@ -1,0 +1,21 @@
+{
+  "status": "ok",
+  "network": "testnet",
+  "coreFaucetAmount": 1,
+  "balance": 267,
+  "providers": [],
+  "rateLimits": {},
+  "invitationsEnabled": true,
+  "invitationNetwork": "mainnet",
+  "invitationAmount": 0.03,
+  "invitationMaxPerRequest": 1,
+  "invitationInventory": {
+    "available": 0,
+    "preparing": 0,
+    "issued": 3
+  },
+  "invitationDepositAddress": "Xm77DBJzsf6aMBSb25BAzTNxcjgvUECEeB",
+  "invitationBalance": 0.00783632,
+  "invitationBalanceSats": 783632,
+  "invitationsUnfunded": true
+}
