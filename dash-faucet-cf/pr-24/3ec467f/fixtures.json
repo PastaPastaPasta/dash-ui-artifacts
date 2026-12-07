@@ -1,0 +1,164 @@
+{
+  "healthy": {
+    "status": "ok",
+    "balance": 5000,
+    "coreFaucetAmount": 1,
+    "rateLimitPerHour": 3,
+    "depositAddress": "yPrynRN6ViX2rCcRL5SoSi8ntcWgdHSEaS",
+    "blockHeight": 1605734,
+    "availableUtxos": 1,
+    "network": "testnet",
+    "turnstileSiteKey": "0x4AAAAAAEc7OCY_Mbh19FLS",
+    "capEndpoint": "https://faucet.dashhq.org/cap/v1/",
+    "hardCapEndpoint": "https://faucet.dashhq.org/cap/hard/",
+    "rateLimits": {
+      "soft": 3,
+      "turnstile": 10,
+      "hard": 25
+    },
+    "balanceSats": 500000000000,
+    "poolUtxos": 0,
+    "collateralUtxos": 0,
+    "spentTodaySats": 0,
+    "dailyBudgetSats": 50000000000,
+    "source": "insight",
+    "providers": [
+      {
+        "name": "insight",
+        "ok": true,
+        "height": 1605734,
+        "error": null
+      },
+      {
+        "name": "dapi:68.67.122.2",
+        "ok": true,
+        "height": 1605734,
+        "error": null
+      },
+      {
+        "name": "dapi:68.67.122.5",
+        "ok": true,
+        "height": 1605734,
+        "error": null
+      },
+      {
+        "name": "dapi:85.209.243.7",
+        "ok": true,
+        "height": 1605734,
+        "error": null
+      }
+    ],
+    "dryRun": false,
+    "apiKeysEnabled": true,
+    "accountUrl": "https://faucet.dashhq.org/keys",
+    "keyMaxPerRequest": 5000,
+    "amountLimits": {
+      "turnstileAbove": 2,
+      "publicMax": 25,
+      "signedInMax": 5000,
+      "perIpDaily": 25
+    },
+    "mnCollateralAmount": 1000,
+    "invitationsEnabled": true,
+    "invitationNetwork": "mainnet",
+    "invitationAmount": 0.03,
+    "invitationExpiresIn": 3600,
+    "invitationMaxPerRequest": 1,
+    "invitationRateWindow": 0,
+    "invitationInventory": {
+      "available": 30,
+      "preparing": 0,
+      "issued": 0
+    },
+    "invitationDepositAddress": "Xm77DBJzsf6aMBSb25BAzTNxcjgvUECEeB",
+    "invitationBalance": 0.00783632,
+    "invitationBalanceSats": 783632,
+    "invitationsUnfunded": false,
+    "codeDailyBudgetSats": 25000000000,
+    "runwayWarnDays": 7,
+    "avgDailySpendSats": 13000000000,
+    "runwayDays": 38.4,
+    "reserveWarning": null
+  },
+  "short": {
+    "status": "ok",
+    "balance": 800,
+    "coreFaucetAmount": 1,
+    "rateLimitPerHour": 3,
+    "depositAddress": "yPrynRN6ViX2rCcRL5SoSi8ntcWgdHSEaS",
+    "blockHeight": 1605734,
+    "availableUtxos": 1,
+    "network": "testnet",
+    "turnstileSiteKey": "0x4AAAAAAEc7OCY_Mbh19FLS",
+    "capEndpoint": "https://faucet.dashhq.org/cap/v1/",
+    "hardCapEndpoint": "https://faucet.dashhq.org/cap/hard/",
+    "rateLimits": {
+      "soft": 3,
+      "turnstile": 10,
+      "hard": 25
+    },
+    "balanceSats": 80000000000,
+    "poolUtxos": 0,
+    "collateralUtxos": 0,
+    "spentTodaySats": 0,
+    "dailyBudgetSats": 50000000000,
+    "source": "insight",
+    "providers": [
+      {
+        "name": "insight",
+        "ok": true,
+        "height": 1605734,
+        "error": null
+      },
+      {
+        "name": "dapi:68.67.122.2",
+        "ok": true,
+        "height": 1605734,
+        "error": null
+      },
+      {
+        "name": "dapi:68.67.122.5",
+        "ok": true,
+        "height": 1605734,
+        "error": null
+      },
+      {
+        "name": "dapi:85.209.243.7",
+        "ok": true,
+        "height": 1605734,
+        "error": null
+      }
+    ],
+    "dryRun": false,
+    "apiKeysEnabled": true,
+    "accountUrl": "https://faucet.dashhq.org/keys",
+    "keyMaxPerRequest": 5000,
+    "amountLimits": {
+      "turnstileAbove": 2,
+      "publicMax": 25,
+      "signedInMax": 5000,
+      "perIpDaily": 25
+    },
+    "mnCollateralAmount": 1000,
+    "invitationsEnabled": true,
+    "invitationNetwork": "mainnet",
+    "invitationAmount": 0.03,
+    "invitationExpiresIn": 3600,
+    "invitationMaxPerRequest": 1,
+    "invitationRateWindow": 0,
+    "invitationInventory": {
+      "available": 30,
+      "preparing": 0,
+      "issued": 0
+    },
+    "invitationDepositAddress": "Xm77DBJzsf6aMBSb25BAzTNxcjgvUECEeB",
+    "invitationBalance": 0.00783632,
+    "invitationBalanceSats": 783632,
+    "invitationsUnfunded": false,
+    "codeDailyBudgetSats": 25000000000,
+    "runwayWarnDays": 7,
+    "avgDailySpendSats": 13000000000,
+    "runwayDays": 6.1,
+    "reserveWarning": "low_runway"
+  }
+}
