@@ -12,3 +12,5 @@
 | `*/home-signed-out-*` | Amount hint and the API key card (card is hidden below 900px by existing CSS) |
 | `*/home-dashorg-*` | Signed-in dash.org hint with 1005 entered |
 | `*/keys-dashorg-*` | Keys page note for a dash.org sign-in |
+
+**Superseded** by `../7855491/` (keys-page note gained the admin-limit clause).
