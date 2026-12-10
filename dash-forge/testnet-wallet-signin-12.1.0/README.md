@@ -22,3 +22,15 @@ Left is Forge `0caaecfd1387e234ca0c0cd62d1d66ddd429a9de`. Right is `5a4e02207f3b
 |---|---|---|
 | 390 px | [Comparison](web-390-light.png) | [Comparison](web-390-dark.png) |
 | 1280 px | [Comparison](web-1280-light.png) | [Comparison](web-1280-dark.png) |
+
+## Live web sign-in on protocol 15
+
+The static testnet build of Forge commit `79f736746c3a71bc4870902f462f89737f7e1743` signed in with the same released DashPay 12.1.0 testnet APK. A fresh Pixel 7 browser context at 390 CSS pixels opened the sign-in sheet. Its **Open in wallet** link delivered the request to the emulator. DashPay displayed **Dash Forge**, the expected test identity, a maximum of **0.05 DASH**, and a **March 10, 2027** expiry.
+
+After approval, Forge verified the wallet response for the expected identity. The browser confirmed the identity, stored the grant, and reloaded Settings. **This browser’s key** showed **#45**, **Your Dash wallet (App Connect)**, **0.05 DASH of 0.05 DASH** remaining and the same expiry. The earlier terminal grant was key #44 and had different limits.
+
+| Wallet approval | Browser Settings after reload |
+|---|---|
+| <img src="review-wallet-approval.png" width="260" alt="DashPay approval screen for Dash Forge"> | <img src="review-browser-key.png" width="340" alt="Settings shows the wallet origin, key number, budget, expiry and Forge scope"> |
+
+The current wallet Details explain that the Android testnet APK installs beside the store app. The quick-start explains how to sign in without an Android phone. [Wallet Details, light](review-details-light.png) · [Wallet Details, dark](review-details-dark.png) · [Quick-start step 3](review-quick-start-copy.png)
