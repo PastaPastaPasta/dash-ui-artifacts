@@ -1,6 +1,6 @@
 # Dash Forge funds and header comparisons
 
-The before revision is `0caaecfd1387e234ca0c0cd62d1d66ddd429a9de`. The after revision is `c53b2fc88ca4cd967e0952844337182cca3c7a24`. Each revision supplied its own React components and generated Tailwind CSS. The fixtures mounted the components with synthetic testnet state and saved their rendered DOM for Chrome. The screenshots use a 2× device scale factor in light and dark themes at 390 and 1280 CSS pixels. Crops focus on the relevant controls.
+The before revision is `0caaecfd1387e234ca0c0cd62d1d66ddd429a9de`. The after revision is `b09d0d0c00a2d4699c19d9f197b9cb4c1f565390`. Each revision supplied its own React components and generated Tailwind CSS. The fixtures mounted the components with synthetic testnet state and saved their rendered DOM for Chrome. The screenshots use a 2× device scale factor in light and dark themes at 390 and 1280 CSS pixels. Crops focus on the relevant controls.
 
 The signed-in funds fixture has a balance of 0.000099 DASH, a 0.01 DASH key budget and an October 1, 2026 expiry. The balance admission example requires 0.002 DASH. The header, branch action and search controls share a synthetic repo shell. The renewal comparison clicks the identity-file button with key #6 in a funded test session. No credentials were entered and no transactions were sent.
 
