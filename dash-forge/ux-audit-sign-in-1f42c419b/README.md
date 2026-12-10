@@ -20,3 +20,4 @@ The fixtures use a synthetic wallet response, stored identity and 12 masked word
 | Lost unlock during renewal | [dg](dg.png) · [Identity import](lock.png) |
 | Login route | [Checking the session](resume.png) · [Kept session](signed-in.png) |
 | Create an identity | [Masked backup](backup.png) · [Username](name.png) · [Protection](protect.png) |
+| Protection choices and errors | [Passkey ready](passkey-ready.png) · [No passkey support](no-passkey.png) · [Passkey could not protect this key](wallet-passkey-error.png) · [Stored keys or settings need protection](held-keys-error.png) |
