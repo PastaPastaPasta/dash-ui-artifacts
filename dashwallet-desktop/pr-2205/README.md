@@ -1,6 +1,6 @@
 # DashPay Desktop — PR 2205
 
-Base `6bd2a271425d7c012543914685222dd8b5bbedec` (`before/`); feature `324f182d4b97c459628a8f09c7dd44b73b2ce687` (`after/`). Pinned Playwright Chromium fixture, 1280×820, English, light and dark. Panel crops with the fixture phrase grid masked during capture. No real wallet or clipboard data.
+Base `16f0bd9a7d9dddb31086c6d66588c6c848cfb25d` (`before/`); feature `8b2bb42d79cc134ee30f7f6d1aca616bae20c97e` (`after/`). Pinned Playwright Chromium fixture, 1280×820, English, light and dark. Panel crops with the fixture phrase grid masked during capture. No real wallet or clipboard data.
 
 | Filename | Fixture and state |
 | --- | --- |
