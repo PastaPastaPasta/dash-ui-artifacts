@@ -1,0 +1,45 @@
+e5400f0e92ec043ce8a18522767913247e2a04f3
+running 22 tests
+test tests::emulator ... ignored, requires a local T1B1 or T2T1 emulator with the all x12 test mnemonic
+test tests::message_display_limits ... ok
+test unlock::tests::legacy_features_without_an_internal_name_still_require_signed_universal_firmware ... ok
+test unlock::tests::model_t_version_and_unlock_boundaries ... ok
+test unlock::tests::validate_positions_and_confirm_normalized_hidden_wallet_before_ack ... ok
+test wire::tests::cancellation_drains_the_reply_even_with_an_in_flight_prompt ... ok
+test tests::account_scope ... ok
+test wire::tests::cancelled_mid_frame_drains_continuations_before_the_next_request ... ok
+test unlock::tests::a_locked_one_needs_pin_protection_to_defer_the_passphrase_check ... ok
+test wire::tests::end_session_preserves_device_failure_codes ... ok
+test wire::tests::framing_checks_header_length_and_every_continuation ... ok
+test wire::tests::lock_finishes_the_current_frame_and_only_allows_cleanup ... ok
+test wire::tests::mistyped_hidden_wallet_never_sends_an_ack ... ok
+test wire::tests::model_one_unlocks_once_and_sends_an_explicit_standard_wallet ... ok
+test wire::tests::model_t_never_asks_the_host_for_secrets ... ok
+test wire::tests::established_sessions_end_on_success_refusal_and_account_mismatch ... ok
+test wire::tests::only_current_pin_during_one_unlock_can_prompt ... ok
+test wire::tests::pin_cancellation_drains_an_optional_countdown_failure_before_session_end ... ok
+test wire::tests::pin_wait_distinguishes_session_expiry_from_a_disconnect ... ok
+test transaction::tests::reject_untrusted_inputs_before_usb ... ok
+test transaction::tests::verify_model_t_payment_and_detect_substitution ... ok
+test transaction::tests::streamed_prevouts_and_checked_change ... ok
+test result: ok. 21 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.01s
+(1, 12, 1) unlocked False pin True passphrase True
+running 1 test
+test tests::emulator ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 21 filtered out; finished in 3.51s
+(1, 14, 2) unlocked False pin True passphrase True
+running 1 test
+test tests::emulator ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 21 filtered out; finished in 3.13s
+(1, 14, 3) unlocked False pin True passphrase True
+running 1 test
+test tests::emulator ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 21 filtered out; finished in 3.23s
+(2, 13, 1) unlocked True pin False passphrase False
+running 1 test
+test tests::emulator ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 21 filtered out; finished in 14.42s
+(1, 12, 1) unlocked True pin False passphrase False
+running 1 test
+test tests::emulator ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 21 filtered out; finished in 1.55s
