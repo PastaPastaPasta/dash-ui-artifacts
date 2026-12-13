@@ -1,0 +1,35 @@
+Firmware 1.12.1 standard
+
+running 1 test
+test tests::emulator ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 22 filtered out; finished in 1.58s
+
+Firmware 1.12.1 locked
+
+running 1 test
+test tests::emulator ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 22 filtered out; finished in 3.28s
+
+Firmware 1.14.2 locked
+
+running 1 test
+test tests::emulator ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 22 filtered out; finished in 3.16s
+
+Firmware 1.14.3 locked
+
+running 1 test
+test tests::emulator ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 22 filtered out; finished in 3.51s
+
+Firmware 2.13.1 standard
+
+running 1 test
+test tests::emulator ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 22 filtered out; finished in 2.37s
+
