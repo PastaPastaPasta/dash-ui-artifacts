@@ -1,0 +1,4 @@
+PR 2668 UI artifacts
+
+Renderer screenshots were captured from dashpay-desktop head d315dc0b9b1bcc016cb62077b35f1b08ca563610.
+The desktop filtered-search state includes the visible keyboard focus ring added in this head.
