@@ -1,0 +1,4 @@
+PR 2668 UI artifacts
+
+Renderer screenshot state was revalidated at dashpay-desktop head 4b092e31e0cc7257e24c0d4f2eb409c6ea3678a0.
+The commit only updates E2E selectors to follow the chooser's intentional largest-first sort, so the rendered states are byte-identical to the prior artifact capture at a4d5fbd56395b743a2e697087af61e789f81d760.
