@@ -1,0 +1,4 @@
+PR 2668 UI artifacts
+
+The current PR head is d094f54535e5408cfa9465753d2ffdb81dd83b3a after a clean rebase onto main at 39165ad866.
+The rendered chooser states are unchanged from the d315dc0b9b capture. This marker pins the artifact set to the rebased head.
