@@ -3,7 +3,8 @@
 | | |
 | --- | --- |
 | Before | `b68a85aef425304409256e0d6b7c118267f69240`, the base on `develop`, with platform `e432ee2c334e96e866d47617c9db77b23d29753f` |
-| After | `48dad878f2d4195e0b6213747a2e31937b61c521`, the PR head, with platform `94fd4f64f7f8a9dba7c8cf9542f34c265b62840d` |
+| After | `48dad878f2d4195e0b6213747a2e31937b61c521`, with platform `94fd4f64f7f8a9dba7c8cf9542f34c265b62840d` |
+| Head | `8226381e657cf12751ad84c2c08cb048bea61f08`: the commits after `48dad878f2` change no screen shown here |
 | Kept from before | `3951d9439fdca7e1876cb2bc6111677303ec6264` with platform `b41fc3896bf8df16978756f13c4421ef3952df34`, for the screens the later commits do not change: `result/sending-dark`, `closed-while-sending-*`, `reopened-while-sending-*`, `pending-*`, `rejected-*`, `document-confirmed-*`, and `small/` except `other-identity*` and `update*` |
 | Build | scheme `dashpay`, Debug, iOS 27.0 simulator |
 | Wallet | one throwaway testnet wallet with two identities made for this: `sign-demo-main-8b8e` (`8BLMZXJrKyfDE3M9ZbGYBwoVuFFygpYmrpTGmoHaZEmD`) and `sign-demo-second-8b8e` (`FgTwRfzVNMFVXUq8Pu4xcDLepqME7CrKY3mTuKzWEop5`) |
@@ -26,7 +27,6 @@ library has a fixed size, as on every screen of the app; the decoded fields and 
 | The recorded transfer | `9782041ba7aa92ebc83374f47b50419016f1fdbb53ae606e7954931edefaf586` | 819896 |
 | Identity update (`after/update-*`, `result/update-confirmed-*`) | `f6aa49deb2be1611bd018d2a44d556bc2a742730e2b841f342cd589a7223812b` | 819898 |
 | Transfer, app killed while sending (`result/confirmed-after-kill-light`) | `3f5cca317ee53c273a66ff8a703d8283d1c2a2fe5c2d7bc6221c08e51841c730` | 819899 |
-| Transfer left "not sent", then sent (`result/not-sent-retried-light`) | `2449fff8a446837fe69643ada55f4cdc178d5b04109d386eba8b7d8e66a3ae24` | 819902 |
 | Document batch, on the earlier commit (`result/document-confirmed-*`) | `1905e33685e5dd290eda0644ed47da28a1ec5cf412d9591c96a0af1724d44119` | 819801 |
 
 ## Images
@@ -48,5 +48,4 @@ library has a fixed size, as on every screen of the app; the decoded fields and 
 | `result/sending-*`, `closed-while-sending-*`, `reopened-while-sending-*`, `pending-*` | Waiting; the sheet closed meanwhile; the link opened again; no proved result after about 50 seconds |
 | `result/stale-*`, `insufficient-*`, `rejected-*` | A used nonce; too few credits (the same link with another identity active asks to switch first, then shows the balance again); refused by Platform |
 | `result/confirmed-after-kill-*` | The app was killed while sending; the same link sent the same bytes |
-| `result/not-sent-reopened-*`, `not-sent-retried-*` | A request left "not sent" by the fixture, opened in the PR's build, then sent for real |
 | `fixture/could-not-check-*`, `not-sent-*`, `long-key-*` | The wallet cannot learn what the key to turn off is; nothing reached Platform; a post-quantum key, shortened, with a button that copies all of it |
