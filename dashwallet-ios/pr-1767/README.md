@@ -3,15 +3,18 @@
 | | |
 | --- | --- |
 | Before | `b68a85aef425304409256e0d6b7c118267f69240`, the base on `develop`, with platform `e432ee2c334e96e866d47617c9db77b23d29753f` |
-| After | `3951d9439fdca7e1876cb2bc6111677303ec6264`, the PR head, with platform `b41fc3896bf8df16978756f13c4421ef3952df34` |
+| After | `48dad878f2d4195e0b6213747a2e31937b61c521`, the PR head, with platform `94fd4f64f7f8a9dba7c8cf9542f34c265b62840d` |
+| Kept from before | `3951d9439fdca7e1876cb2bc6111677303ec6264` with platform `b41fc3896bf8df16978756f13c4421ef3952df34`, for the screens the later commits do not change: `result/sending-dark`, `closed-while-sending-*`, `reopened-while-sending-*`, `pending-*`, `rejected-*`, `document-confirmed-*`, and `small/` except `other-identity*` and `update*` |
 | Build | scheme `dashpay`, Debug, iOS 27.0 simulator |
 | Wallet | one throwaway testnet wallet with two identities made for this: `sign-demo-main-8b8e` (`8BLMZXJrKyfDE3M9ZbGYBwoVuFFygpYmrpTGmoHaZEmD`) and `sign-demo-second-8b8e` (`FgTwRfzVNMFVXUq8Pu4xcDLepqME7CrKY3mTuKzWEop5`) |
 
 `before/`, `after/`, `result/` and `recording/` are an iPhone 17 (402 pt) and the live app against testnet with real
-links. `before/link-*` and `after/transfer-*` were opened with the same link.
+links. `before/link-*` and `after/transfer-*` were opened with a link to the same kind of transfer. The page the recording
+starts from is a local one with one such link; `yap.pr` is only the return address.
 
-**`fixture/` is not live.** Those two answers cannot be forced on testnet, so a capture-only build of the same commit
-stood in for the SDK's answer. That code is not in the PR.
+**`fixture/` is not live.** Those three states cannot be forced on testnet, so a capture-only build of the same commit
+stood in for the SDK's answer. That code is not in the PR. Post-quantum keys come with a later protocol version; on
+testnet the wallet answers such a request with "unsupported".
 
 `small/` is an iPhone SE (375 pt) with the system text size at "accessibility large". Text from the app's component
 library has a fixed size, as on every screen of the app; the decoded fields and ids scale.
@@ -20,10 +23,11 @@ library has a fixed size, as on every screen of the app; the decoded fields and 
 
 | Request | Transaction | Block |
 | --- | --- | --- |
-| The recorded transfer | `dad3a020369c8728d808b7be2bb7125a35b9c7fc4bfaacc818f6b85978504a04` | 819797 |
-| Document batch (`result/document-confirmed-*`) | `1905e33685e5dd290eda0644ed47da28a1ec5cf412d9591c96a0af1724d44119` | 819801 |
-| Identity update (`result/update-confirmed-*`) | `5078b36ce289e8d801b11435503a552cdd806322dda6c1ac9e15f9220d579f35` | 819802 |
-| Transfer, app killed while sending (`result/confirmed-after-kill-light`) | `4465daf3f125258958355803b1de49ec52e546624c6c5a4683c1eb5290a83f52` | 819825 |
+| The recorded transfer | `9782041ba7aa92ebc83374f47b50419016f1fdbb53ae606e7954931edefaf586` | 819896 |
+| Identity update (`after/update-*`, `result/update-confirmed-*`) | `f6aa49deb2be1611bd018d2a44d556bc2a742730e2b841f342cd589a7223812b` | 819898 |
+| Transfer, app killed while sending (`result/confirmed-after-kill-light`) | `3f5cca317ee53c273a66ff8a703d8283d1c2a2fe5c2d7bc6221c08e51841c730` | 819899 |
+| Transfer left "not sent", then sent (`result/not-sent-retried-light`) | `2449fff8a446837fe69643ada55f4cdc178d5b04109d386eba8b7d8e66a3ae24` | 819902 |
+| Document batch, on the earlier commit (`result/document-confirmed-*`) | `1905e33685e5dd290eda0644ed47da28a1ec5cf412d9591c96a0af1724d44119` | 819801 |
 
 ## Images
 
@@ -33,7 +37,7 @@ library has a fixed size, as on every screen of the app; the decoded fields and 
 | `before/link-*` | The link before this change |
 | `after/transfer-*`, `transfer-details-*` | The same link, and the rest of its sheet |
 | `after/document-*`, `document-read-*` | A document batch: Approve is offered once the decoded fields were read to the end |
-| `after/update-*`, `update-details-*` | An identity update that adds a key, signed by the master key |
+| `after/update-*`, `update-key-*`, `update-details-*` | An identity update that adds a key, signed by the master key: the top of the sheet, the key's type, public key and read-only flag, and the rest |
 | `after/master-change-*` | An identity update that turns the master key off (shown, not approved) |
 | `after/fee-*` | A fee raised by 50% |
 | `after/other-identity-*`, `not-held-*` | Another identity of this wallet has to sign; one that is not in this wallet |
@@ -42,7 +46,7 @@ library has a fixed size, as on every screen of the app; the decoded fields and 
 | `after/pin-*`, `pin-cancelled-*`, `another-request-*`, `declined-return-*` | The PIN; cancelled; a second request while one is on screen; after Deny |
 | `result/confirmed-*`, `returned-to-app`, `already-done-*` | Confirmed; back in the browser; the same link again |
 | `result/sending-*`, `closed-while-sending-*`, `reopened-while-sending-*`, `pending-*` | Waiting; the sheet closed meanwhile; the link opened again; no proved result after about 50 seconds |
-| `result/stale-*`, `insufficient-*`, `rejected-*` | A used nonce; too few credits, and the link opened again; refused by Platform |
+| `result/stale-*`, `insufficient-*`, `rejected-*` | A used nonce; too few credits (the same link with another identity active asks to switch first, then shows the balance again); refused by Platform |
 | `result/confirmed-after-kill-*` | The app was killed while sending; the same link sent the same bytes |
 | `result/not-sent-reopened-*`, `not-sent-retried-*` | A request left "not sent" by the fixture, opened in the PR's build, then sent for real |
-| `fixture/could-not-check-*`, `not-sent-*` | Platform cannot be read; nothing reached it |
+| `fixture/could-not-check-*`, `not-sent-*`, `long-key-*` | The wallet cannot learn what the key to turn off is; nothing reached Platform; a post-quantum key, shortened, with a button that copies all of it |
