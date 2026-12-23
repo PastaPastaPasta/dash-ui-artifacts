@@ -1,0 +1,7 @@
+2026-12-23T09:06:38.081859Z  INFO platform_wallet::wallet::identity::network::app_transition: app transition: broadcast not acknowledged error=Dapi client error: no available addresses to use may_have_been_sent=true
+2026-12-23T09:06:38.081962Z  INFO platform_wallet::wallet::identity::network::app_transition: app transition: no result reported error=Dapi client error: no available addresses to use
+2026-12-23T09:06:38.082075Z  INFO platform_wallet::wallet::identity::network::app_transition: app transition: its block could not be read error=Dapi client error: no available addresses to use
+2026-12-23T09:06:39.083105Z  INFO platform_wallet::wallet::identity::network::app_transition: app transition: its block could not be read error=Dapi client error: no available addresses to use
+2026-12-23T09:06:41.087931Z  INFO platform_wallet::wallet::identity::network::app_transition: app transition: its block could not be read error=Dapi client error: no available addresses to use
+2026-12-23T09:06:44.158024Z  INFO platform_wallet::wallet::identity::network::app_transition: app transition: its block could not be read error=Dapi client error: no available addresses to use
+2026-12-23T09:06:48.163680Z  INFO platform_wallet::wallet::identity::network::app_transition: app transition: its block could not be read error=Dapi client error: no available addresses to use
