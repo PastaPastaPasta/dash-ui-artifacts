@@ -4,7 +4,7 @@
 | --- | --- |
 | Before | `b68a85aef425304409256e0d6b7c118267f69240`, the base on `develop`, with platform `e432ee2c334e96e866d47617c9db77b23d29753f` |
 | After | `48dad878f2d4195e0b6213747a2e31937b61c521`, with platform `94fd4f64f7f8a9dba7c8cf9542f34c265b62840d` |
-| Head | `8226381e657cf12751ad84c2c08cb048bea61f08`: the commits after `48dad878f2` change no screen shown here |
+| Later | Of the commits after `48dad878f2`, only two change a screen shown here: `06f230c8d6` (`after/app-update-*`) and `c68bb8178f` (see `after/malformed-*`) |
 | Kept from before | `3951d9439fdca7e1876cb2bc6111677303ec6264` with platform `b41fc3896bf8df16978756f13c4421ef3952df34`, for the screens the later commits do not change: `result/sending-dark`, `closed-while-sending-*`, `reopened-while-sending-*`, `pending-*`, `rejected-*`, `document-confirmed-*`, and `small/` except `other-identity*` and `update*` |
 | Build | scheme `dashpay`, Debug, iOS 27.0 simulator |
 | Wallet | one throwaway testnet wallet with two identities made for this: `sign-demo-main-8b8e` (`8BLMZXJrKyfDE3M9ZbGYBwoVuFFygpYmrpTGmoHaZEmD`) and `sign-demo-second-8b8e` (`FgTwRfzVNMFVXUq8Pu4xcDLepqME7CrKY3mTuKzWEop5`) |
@@ -28,6 +28,7 @@ library has a fixed size, as on every screen of the app; the decoded fields and 
 | Identity update (`after/update-*`, `result/update-confirmed-*`) | `f6aa49deb2be1611bd018d2a44d556bc2a742730e2b841f342cd589a7223812b` | 819898 |
 | Transfer, app killed while sending (`result/confirmed-after-kill-light`) | `3f5cca317ee53c273a66ff8a703d8283d1c2a2fe5c2d7bc6221c08e51841c730` | 819899 |
 | Document batch, on the earlier commit (`result/document-confirmed-*`) | `1905e33685e5dd290eda0644ed47da28a1ec5cf412d9591c96a0af1724d44119` | 819801 |
+| Transfer on `c68bb8178f` (no image) | `7d8221110c609525280351d869398b890393a1067f5293e512a389c2a37ea96e` | |
 
 ## Images
 
@@ -43,7 +44,8 @@ library has a fixed size, as on every screen of the app; the decoded fields and 
 | `after/fee-*` | A fee raised by 50% |
 | `after/other-identity-*`, `not-held-*` | Another identity of this wallet has to sign; one that is not in this wallet |
 | `after/expired-*`, `expiry-too-far-ahead-*`, `wrong-network-*` | Expired; more than an hour ahead; a mainnet request in a testnet wallet |
-| `after/malformed-*`, `already-signed-*`, `unsupported-*` | Bytes the wallet refuses |
+| `after/malformed-*`, `already-signed-*`, `unsupported-*` | Bytes the wallet refuses. All but `unsupported-*` are on `c68bb8178f`, which changed their text |
+| `after/key-already-held-light` | A request that adds a key the identity already holds: refused before the PIN, on `c68bb8178f` with platform `b6c35cbc73c9dc5ebb8813e9e14e7a5d8640da56` |
 | `after/pin-*`, `pin-cancelled-*`, `another-request-*`, `declined-return-*` | The PIN; cancelled; a second request while one is on screen; after Deny |
 | `result/confirmed-*`, `returned-to-app`, `already-done-*` | Confirmed; back in the browser; the same link again |
 | `result/sending-*`, `closed-while-sending-*`, `reopened-while-sending-*`, `pending-*` | Waiting; the sheet closed meanwhile; the link opened again; no proved result after about 50 seconds |
