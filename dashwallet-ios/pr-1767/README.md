@@ -35,7 +35,7 @@ library has a fixed size, as on every screen of the app; the decoded fields and 
 | --- | --- |
 | `recording/transfer.*` | A whole transfer: link, sheet, PIN, sent, confirmed, back to the app |
 | `before/link-*` | The link before this change |
-| `after/app-update-*` | A `dashpay://` link this version does not know (`dashpay://future?v=3`), on `06f230c8d6` |
+| `after/app-update-*` | A `dashpay://` link this version does not know (`dashpay://future?v=3`). Dark is on `06f230c8d6`; light is from a build just before that commit, with the same dialog view |
 | `after/transfer-*`, `transfer-details-*` | The same link, and the rest of its sheet |
 | `after/document-*`, `document-read-*` | A document batch: Approve is offered once the decoded fields were read to the end |
 | `after/update-*`, `update-key-*`, `update-details-*` | An identity update that adds a key, signed by the master key: the top of the sheet, the key's type, public key and read-only flag, and the rest |
