@@ -52,3 +52,24 @@ library has a fixed size, as on every screen of the app; the decoded fields and 
 | `result/stale-*`, `insufficient-*`, `rejected-*` | A used nonce; too few credits (the same link with another identity active asks to switch first, then shows the balance again); refused by Platform |
 | `result/confirmed-after-kill-*` | The app was killed while sending; the same link sent the same bytes |
 | `fixture/could-not-check-*`, `not-sent-*`, `long-key-*` | The wallet cannot learn what the key to turn off is; nothing reached Platform; a post-quantum key, shortened, with a button that copies all of it |
+
+## The sign request story (dashwallet-ios#1812)
+
+The folder [`story-1812`](story-1812/) holds the sheet as it is from commit `549691089` on, all in the live app on testnet. It replaces the approval sheets under `after/`, `small/` and `recording/`, which show the layout before it; the results and the app-update dialog did not change.
+
+| File | What it shows |
+| --- | --- |
+| `transfer-light`, `transfer-dark` | An ordinary request |
+| `transfer-sender-signer-light` | The same, further down: who asks, who signs, how long it stays valid |
+| `critical-key-*`, `critical-master-key-*` | Critical: a key without limits, a master key (proposed design) |
+| `high-username-*` | High: a username given away (proposed design) |
+| `top-up-*`, `topping-up-light` | A balance too low: the balances that can pay the top-up, and the top-up running (proposed design) |
+| `top-up-none-*` | No balance can pay it |
+| `another-identity-*` | The identity is not in this wallet (Ross's design) |
+| `switch-identity-dark` | Another identity of this wallet |
+| `document-light`, `withdrawal-light` | Kinds whose decoded fields have to be read before Approve |
+| `key-with-limits-light` | An added key with a budget and an expiry |
+| `pasted-code-light` | A code pasted into the Send screen's address field |
+| `cannot-read-light` | A malformed request |
+| `home-rows-light`, `home-sent-light` | What the requests moved, on Home |
+| `connections-dark` | The help line on Connections |
