@@ -1,6 +1,6 @@
 # dashpay/platform#7677: DashPay contact requests on protocol version 16
 
-Kotlin example app on an Android API emulator, against a local network at protocol version 16.
+Kotlin example app on an Android emulator, against a local network at protocol version 16.
 Both builds ran on the same device, with the same app data and identities.
 
 - **Before:** base commit `2d6ee43f245ea82b4ea8dd3c49c9ee07eb352b5b`.
