@@ -2,7 +2,7 @@
 
 - PR: https://github.com/dashpay/dashpay-desktop/pull/3180
 - Before base: `65e758f4c641152d5aebf692df02662d7bd654f5`
-- After head: `87ab862348a4f4ce1bfe87bfcee2be93ca0fbab4`
+- After head: `87ab862348c33d45f087ced60f1aa2f07b8f1f2f`
 - Environment: headless Chromium in the pinned Playwright Docker image at 1280 × 820, fixture data only, English locale, light and dark themes.
 - Capture date: 2026-12-29 UTC.
 
