@@ -10,8 +10,9 @@ in [`dashpay-sign`](../dashpay-sign).
 | Wallet | a shared testnet wallet made for tests, identity `dwmcompare37` (`CiSEwh7YJgLpZigfNoV2LGyrzk3s6m2W7Yb56fQP2ofh`) |
 | Requests | real links, built with `@dashevo/evo-sdk` for that identity |
 
-Every image but `12-*` is the real app on testnet, nothing in it is made up. `12-*` is the app's own card drawn by a test with
-made-up balances, because a top-up that gets lost cannot be produced at will. The clock and the status bar are Android's demo mode.
+Every image but `12-*` and `13-*` is the real app on testnet, nothing in it is made up. `12-*` is the app's own card drawn by a test
+with made-up balances, because a top-up that gets lost cannot be produced at will. `13-*` is the app's own card drawn by a test,
+not captured on a device. The clock and the status bar are Android's demo mode.
 `small` is a 720x1280 screen at 320 dpi with font scale 2.0, cropped to that screen. `-end` is the same sheet scrolled to its
 end, where Approve becomes available.
 
@@ -26,6 +27,7 @@ end, where Approve becomes available.
 | `09-another-identity`, `10-update-app` | Ross's dialogs. The second is now also reached by a link |
 | `11-small-*` | The shortfall on the small screen with the largest text |
 | `12-top-up-may-repeat-*` | An earlier top-up has no result yet: a warning, and no balance is preselected (added after `746f07513`) |
+| `13-critical-key-without-contract-*` | A transfer or CRITICAL key that is not bound to a contract, whatever its budget or expiry: new text (added after `385dd05ac`) |
 
 ## Transactions on testnet
 
