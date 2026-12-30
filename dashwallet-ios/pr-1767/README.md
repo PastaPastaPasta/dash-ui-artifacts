@@ -84,5 +84,6 @@ The folder [`review-2`](review-2/) holds the screens that changed with it, in th
 | `key-limits-light`, `key-limits-expiry-light` | New limits of a key, next to the ones it has; the second image is further down |
 | `key-limits-fields-light` | The decoded fields of the same request, read to the end: Approve is offered |
 | `key-limits-dark` | A request that leaves the expiry as it is |
-| `contested-name-light` | Registering a username that others may vote on: what it sets aside |
+| `contested-name-light` | Registering a username that others may vote on: what it can set aside at most, on `e7ebda3f89` |
+| `home-withdrawal-light` | A withdrawal to the wallet's own address after its payout: one row, on `e7ebda3f89` |
 | `another-request-dark` | A second request while one is on screen |
