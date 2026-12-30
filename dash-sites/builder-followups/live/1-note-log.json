@@ -1,0 +1,70 @@
+{
+ "ok": true,
+ "link": "https://sitesnote72.id.dashhq.org/",
+ "log": [
+  {
+   "ms": 101,
+   "dialog": true,
+   "noteShown": false,
+   "note": "Open site Details Dismiss",
+   "bar": null,
+   "status": ""
+  },
+  {
+   "ms": 208,
+   "dialog": true,
+   "noteShown": false,
+   "note": "Publishing sitesnote72.dash Checking what is already stored… Open site Details Dismiss",
+   "bar": null,
+   "status": "Checking what is already stored…"
+  },
+  {
+   "ms": 3082,
+   "dialog": false,
+   "noteShown": true,
+   "note": "Publishing sitesnote72.dash Checking what is already stored… Details",
+   "bar": 0,
+   "status": "Checking what is already stored…"
+  },
+  {
+   "ms": 6001,
+   "dialog": false,
+   "noteShown": true,
+   "note": "Publishing sitesnote72.dash Storing part 1 of 3… Details",
+   "bar": 1,
+   "status": "Storing part 1 of 3…"
+  },
+  {
+   "ms": 7950,
+   "dialog": false,
+   "noteShown": true,
+   "note": "Publishing sitesnote72.dash Storing part 2 of 3… Details",
+   "bar": 2,
+   "status": "Storing part 2 of 3…"
+  },
+  {
+   "ms": 9844,
+   "dialog": false,
+   "noteShown": true,
+   "note": "Publishing sitesnote72.dash Storing part 3 of 3… Details",
+   "bar": 3,
+   "status": "Storing part 3 of 3…"
+  },
+  {
+   "ms": 12506,
+   "dialog": false,
+   "noteShown": true,
+   "note": "Publishing sitesnote72.dash Pointing sitesnote72.dash at the new site… Details",
+   "bar": 3,
+   "status": "Pointing sitesnote72.dash at the new site…"
+  },
+  {
+   "ms": 14968,
+   "dialog": false,
+   "noteShown": true,
+   "note": "sitesnote72.dash is published The site shows the change within about a minute. Open site Details Dismiss",
+   "bar": null,
+   "status": "Stored 3 new parts, reused 0. Cost 0.00814 DASH."
+  }
+ ]
+}

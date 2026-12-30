@@ -1,0 +1,42 @@
+{
+ "before": {
+  "now": "2026-12-30T02:38:28.196Z",
+  "samples": 798,
+  "log": [
+   {
+    "at": "2026-12-30T02:37:07.037Z",
+    "dialog": false,
+    "account": "Sign in",
+    "who": "463UDdV3uHdDd86Tv7ATks2kuLKuqGL1v8ACG5SSTwi4",
+    "confirm": false,
+    "request": false,
+    "status": "Waiting for your wallet.",
+    "stored": 0
+   }
+  ]
+ },
+ "reopened": {
+  "who": "463UDdV3uHdDd86Tv7ATks2kuLKuqGL1v8ACG5SSTwi4",
+  "ways": true,
+  "start": true,
+  "confirm": false,
+  "done": false,
+  "progress": "",
+  "error": "",
+  "account": "Sign in",
+  "publish": false,
+  "stored": []
+ },
+ "reloaded": {
+  "who": "",
+  "ways": true,
+  "start": true,
+  "confirm": false,
+  "done": false,
+  "progress": "",
+  "error": "",
+  "account": "Sign in",
+  "publish": false,
+  "stored": []
+ }
+}
