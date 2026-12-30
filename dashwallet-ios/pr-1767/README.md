@@ -76,7 +76,7 @@ The folder [`story-1812`](story-1812/) holds the sheet as it is from commit `549
 
 ## After the second review (2026-12-30)
 
-The folder [`review-2`](review-2/) holds the screens that changed with it, in the live app on testnet, on `27df878f6c`. `critical-key-*` replaces the images of that name in `story-1812`.
+The folder [`review-2`](review-2/) holds the screens that changed with it, in the live app on testnet, on `b2e06f1057`. `critical-key-*` replaces the images of that name in `story-1812`.
 
 | File | What it shows |
 | --- | --- |
