@@ -73,3 +73,16 @@ The folder [`story-1812`](story-1812/) holds the sheet as it is from commit `549
 | `cannot-read-light` | A malformed request |
 | `home-rows-light`, `home-sent-light` | What the requests moved, on Home |
 | `connections-dark` | The help line on Connections |
+
+## After the second review (2026-12-30)
+
+The folder [`review-2`](review-2/) holds the screens that changed with it, in the live app on testnet, on `27df878f6c`. `critical-key-*` replaces the images of that name in `story-1812`.
+
+| File | What it shows |
+| --- | --- |
+| `critical-key-*` | Critical: a key that works with every contract. This one has a spending limit and an expiry |
+| `key-limits-light`, `key-limits-expiry-light` | New limits of a key, next to the ones it has; the second image is further down |
+| `key-limits-fields-light` | The decoded fields of the same request, read to the end: Approve is offered |
+| `key-limits-dark` | A request that leaves the expiry as it is |
+| `contested-name-light` | Registering a username that others may vote on: what it sets aside |
+| `another-request-dark` | A second request while one is on screen |
